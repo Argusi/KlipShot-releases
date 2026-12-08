@@ -239,7 +239,7 @@ Recipes work with Enter, a double-click, Copy to clipboard (Ctrl+C) and quick pa
 - The filled-in text is also saved as a new clip in the InBox, as if you'd copied it. The recipe itself stays as it was.
 - **Cancel** pastes nothing, and the next Ctrl+V asks again. **Paste as it is** pastes the blanks as they are.
 - `{{clipboard}}` is what you'd copied before the recipe.
-- KlipShot stops waiting as soon as something else is copied, or recipes are turned off. While it waits, it watches only for Ctrl+V and Shift+Insert, and lets them through as usual in KlipShot itself.
+- KlipShot stops waiting as soon as something else is copied, or recipes are turned off. While it waits, it watches only for the paste keys PowerPaste counts: Ctrl+V and Shift+Insert, and Ctrl+V with Shift or Alt too (an app's own Paste without formatting, say) unless that's one of KlipShot's keys. It lets them through as usual in KlipShot itself.
 - Paste from an app's own menu or a right-click doesn't go through KlipShot, so it pastes the blanks as they are.
 - Windows doesn't let KlipShot see Ctrl+V in an app running as administrator. When one comes to the front, a notice offers to fill in the blanks straight away. Click it, and Ctrl+V pastes the filled-in text there.
 

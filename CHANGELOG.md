@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [1.6.3] - 2026-12-07
+
+### Fixed
+- **A waiting recipe asks for its blanks on the same paste keys PowerPaste counts.** An app's own Ctrl+Shift+V (Paste without formatting) or Ctrl+Alt+V, when it isn't one of KlipShot's keys, used to paste the recipe with its {{blanks}} in. Now it asks for them first, as Ctrl+V does.
+- **Saving a screen clip to a folder that can't be written to** says so in a plain message, as saving an image clip does, instead of a general KlipShot error.
+
 ## [1.6.2] - 2026-11-19
 
 ### Fixed
