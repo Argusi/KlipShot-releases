@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [1.6.4] - 2026-12-07
+
+### Fixed
+- **One notice at a time for apps running as administrator.** The first such app you met during PowerPaste, or with a recipe waiting, showed two notices in a row, and the second hid the first. Now only the one about PowerPaste or the recipe shows, and the general note about KlipShot's keys waits for another time.
+
 ## [1.6.3] - 2026-12-07
 
 ### Fixed
