@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [1.7.1] - 2026-12-11
+
+### Fixed
+- **Pasting into a folder or the desktop works for screen clips and copied text.** In 1.7.0, a screen clip often wasn't made into a file, and text copied from a browser or most other apps never was, because it had formatting. Now both are. The text's formatting stays on the clipboard as it was, so pasting it anywhere else keeps it. Copies that also hold Word's or Excel's embedded objects are still left as they are.
+
 ## [1.7.0] - 2026-12-11
 
 ### Added
