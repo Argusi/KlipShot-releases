@@ -69,6 +69,8 @@ When the clip is a table, Paste as text also offers table changes. A range copie
 
 **Clean up links** removes tracking tags such as `utm_…` and `fbclid` from every web link in the text. Product links from Amazon, eBay, AliExpress, Walmart and Etsy are cut down to just the product, so a long Amazon link becomes `https://www.amazon.com/dp/B0H2C4RDN6`. A chosen variant (size, colour) and affiliate tags, such as Amazon's `tag=`, are kept. Other pages on those sites, such as a search, only lose their tracking tags. YouTube links keep the video and start time. Target, Best Buy, LinkedIn, X (Twitter), Instagram, TikTok, Reddit and Spotify links lose those sites' own share and tracking tags. Redirect links from Google search results, Facebook, Instagram, Outlook Safe Links, YouTube descriptions, LinkedIn and Reddit are swapped for the link they lead to, which is then cleaned too. After pasting, a notice says what was removed, such as "Removed 9 tracking tags in 1 link." Short links such as `a.co/…` or `amzn.to/…` are left as they are, since KlipShot can't see where they lead without opening them.
 
+**Paste into a folder or the desktop:** press **Ctrl+V** in File Explorer or on the desktop, and what you copied is saved there as a file. A picture or screen clip becomes a PNG file, text becomes a .txt file named after its first words, and a lone web address becomes a shortcut that opens it. Pasting a clip from KlipShot into a folder does the same. It works for every KlipShot clip, and for copies of plain text or a picture from other apps, such as Notepad or the Snipping Tool. A copy with formatting, such as from Word or a web page, can't be put back exactly once a file is added, so it's left as it is there: paste it from KlipShot instead. Copies that apps mark as private, as password managers do, never become files. Explorer makes the file, so a name already in the folder gets "(2)", and Ctrl+Z takes it away again. The file is only offered while a folder or the desktop is in front, so pasting into other apps works as before. To turn this off, untick **Paste into a folder or the desktop as a file** in Tools → Settings → Pasting.
+
 **Pasting several clips one by one:** in Tools → Settings → Pasting, tick **Keep the window open after pasting** and KlipShot comes back in front after each paste, so you can double-click one clip after another. Or tick **Double-click only copies** to have a double-click only put the clip on the clipboard (Enter still pastes); then press Ctrl+V in your app yourself. To paste a run of clips without going back to KlipShot at all, use [PowerPaste](#powerpaste).
 
 ## Quick paste
@@ -413,7 +415,7 @@ In any app, while KlipShot runs:
 
 | Section | What's there |
 | --- | --- |
-| Pasting | Keep the window open after pasting, Double-click only copies, Go back to the InBox after pasting, [how long PowerPaste waits for a paste](#powerpaste), [recipes](#recipes) on or off and how they write dates and times; quick paste is explained here |
+| Pasting | Keep the window open after pasting, Double-click only copies, Go back to the InBox after pasting, [Paste into a folder or the desktop as a file](#pasting), [how long PowerPaste waits for a paste](#powerpaste), [recipes](#recipes) on or off and how they write dates and times; quick paste is explained here |
 | Smart actions | [Turn Show links off](#smart-actions), all or by type |
 | Smart rules | [Add your own patterns](#your-own-rules) to Show links |
 | Keys | Every KlipShot key, whether it works, and [Try again](#keys) |

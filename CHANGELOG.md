@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-11
+
+### Added
+- **Paste into a folder or the desktop as a file.** Take a screen clip, click a folder or the desktop, and press Ctrl+V: it's saved there as a PNG file. Text becomes a .txt file named after its first words, and a lone web address becomes a shortcut. It works for KlipShot's own clips and screen clips, and for copies of plain text or a picture from other apps. A copy with formatting, such as from Word or a web page, isn't turned into a file there, so nothing about it is lost; paste it from KlipShot instead to get the file. Copies that apps mark as private, as password managers do, never become files. Explorer handles the file itself, so a name already in the folder gets "(2)" and Ctrl+Z takes the file away again. Other apps never see the file, so pasting anywhere else works as before. Turn it off under Tools → Settings → Pasting.
+
+### Fixed
+- **Screen clips always make the copy sound.** After you copied text, the next screen clip was saved silently.
+- **A failed update can't leave KlipShot missing.** If the new KlipShot.exe couldn't be put in place and the old one couldn't be put back either, KlipShot now tries again, and if that still fails, it tells you where your copy is and how to get it back.
+
 ## [1.6.4] - 2026-12-07
 
 ### Fixed
