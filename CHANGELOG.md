@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [1.7.2] - 2026-12-11
+
+### Fixed
+- **A recipe waiting for Ctrl+V survives a visit to a folder or the desktop.** Clicking a folder or the desktop on the way to your app made the next Ctrl+V paste the recipe with its blanks still in. Now the recipe waits as it should, and Ctrl+V in a folder asks for the blanks first, then saves the filled-in text as a file.
+- **Paste plain text works in a folder or on the desktop.** Ctrl+Shift+V there could paste nothing, lose your formatted copy, or leave PowerPaste on the same clip. Now it saves the plain text as a file, then puts your formatted copy back.
+
 ## [1.7.1] - 2026-12-11
 
 ### Fixed
