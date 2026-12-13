@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [1.7.3] - 2026-12-12
+
+### Fixed
+- **Pictures copied in a browser paste into a folder or the desktop as a file.** Vivaldi, Chrome and Edge copy a picture with a note of the page it came from, and KlipShot then didn't make a file of it.
+
 ## [1.7.2] - 2026-12-11
 
 ### Fixed
