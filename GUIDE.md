@@ -208,7 +208,11 @@ A recipe is a text clip with blanks in double braces. Type one into any app and 
 
 `Hi {{name}}, your order {{clipboard}} ships {{date+3}}.`
 
-When you paste it, a small window asks for each blank once, however often it appears. Press Enter to paste, or **Paste as it is** to leave the blanks in. These fill themselves in:
+When you paste it, a small window asks for each blank once, however often it appears. Press Enter to paste, or **Paste as it is** to leave the blanks in.
+
+Type each answer, or fill a blank from the InBox: press the arrow button beside it, or Alt+Down, and pick one of your latest text clips. That's handy when you've copied a name or an order number just before pasting the recipe. The list shows each clip's first line, but the whole clip goes in. Picking one moves you on to the next blank, and you can still change the text before pasting.
+
+These fill themselves in:
 
 | Blank | Becomes |
 |---|---|

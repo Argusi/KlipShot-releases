@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [1.8.0] - 2026-12-16
+
+### Added
+- **Fill a recipe's blanks from the InBox.** When a recipe asks for its blanks, each one now has an arrow button (or press Alt+Down) that lists your latest text clips from the InBox. Pick one to put it in that blank, so details you copied before pasting the recipe don't have to be typed again. You can still type an answer, or change one you picked.
+
 ## [1.7.3] - 2026-12-12
 
 ### Fixed
